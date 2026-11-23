@@ -4,7 +4,7 @@ fun String.addGreeting(): String {
     return "Hello $this"
 }
 
-fun String.repeatTime(n: Int): String {
+fun String.repeatTimes(n: Int): String {
     return this.repeat(n)
 }
 
