@@ -5,5 +5,9 @@ fun dispenseKibble(requestedGram: Int, availableGram: Int, isJammed: Boolean) : 
     if (isJammed) {
         throw DispenserJamException()
     }
+    if (requestedGram > availableGram) {
+        throw FoodEmptyException(requestedGram, availableGram)
+    }
+    println("Kibble dispensed!")
     return availableGram - requestedGram
 }
