@@ -30,5 +30,7 @@ fun main() {
         println("[STOCK WARNING] ${e.message}")
     } catch (e: Exception) {
         println("[GENERIC ERROR] ${e.message}")
+    } finally {
+        println("Morning Checking Cycle Finished.")
     }
 }
