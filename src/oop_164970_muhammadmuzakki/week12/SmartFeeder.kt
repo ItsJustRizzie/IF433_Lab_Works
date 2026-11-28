@@ -33,4 +33,13 @@ fun main() {
     } finally {
         println("Morning Checking Cycle Finished.")
     }
+
+    println("\n=== AFTERNOON SCHEDULE ===")
+    runCatching {
+        dispenseKibble(
+            30,
+            1000,
+            false
+        )
+    }
 }
