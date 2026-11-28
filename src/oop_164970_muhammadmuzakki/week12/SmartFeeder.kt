@@ -11,3 +11,8 @@ fun dispenseKibble(requestedGram: Int, availableGram: Int, isJammed: Boolean) : 
     println("Kibble dispensed!")
     return availableGram - requestedGram
 }
+
+fun main() {
+    println("=== TEST SMART FEEDER ===")
+    var currentKibbleStock = 50
+}
