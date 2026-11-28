@@ -42,4 +42,12 @@ fun main() {
             false
         )
     }
+        .onSuccess { newStock ->
+            currentKibbleStock = newStock
+            println("Current kibble stock: $currentKibbleStock")
+        }
+        .onFailure { exception ->
+            println("Something went wrong. ${exception.message}")
+            println("Optional: Give chicken jerky to your pet manually.")
+        }
 }
