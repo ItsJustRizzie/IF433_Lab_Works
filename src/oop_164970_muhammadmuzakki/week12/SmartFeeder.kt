@@ -15,4 +15,20 @@ fun dispenseKibble(requestedGram: Int, availableGram: Int, isJammed: Boolean) : 
 fun main() {
     println("=== TEST SMART FEEDER ===")
     var currentKibbleStock = 50
+
+    println("\n=== MORNING SCHEDULE ===")
+    try {
+        currentKibbleStock = dispenseKibble(
+            80,
+            currentKibbleStock,
+            false
+        )
+        println("Amount of kibble left: $currentKibbleStock grams")
+    } catch (e: DispenserJamException) {
+        println("[MECHANICAL FAILURE] ${e.message}")
+    } catch (e: FoodEmptyException) {
+        println("[STOCK WARNING] ${e.message}")
+    } catch (e: Exception) {
+        println("[GENERIC ERROR] ${e.message}")
+    }
 }
