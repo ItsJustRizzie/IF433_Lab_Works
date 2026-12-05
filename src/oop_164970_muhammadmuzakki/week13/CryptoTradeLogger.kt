@@ -60,4 +60,8 @@ fun main() {
 
     val loadedData = loadTrades(filePath)
     val totalPnL = loadedData.sumOf { it.pnl }
+
+    println("\n=== VALID TRADE RECORDS ===")
+    loadedData.forEach { println(it) }
+    println("==== TOTAL PnL BERSIH: $totalPnL ====")
 }
