@@ -55,5 +55,9 @@ fun main() {
         TradeRecord(id = 3, symbol = "SOLUSDT", type = "Long", margin = 200.0, pnl = 80.00)
     )
     saveTrades(mockTrades, filePath)
+
     File(filePath).appendText("CORRUPT_ID,DOGEUSDT,Hold,XX,YY\n")
+
+    val loadedData = loadTrades(filePath)
+    val totalPnL = loadedData.sumOf { it.pnl }
 }
